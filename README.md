@@ -12,10 +12,10 @@ Use it for dropshipping product research, price and discount tracking, competito
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [AliExpress Product API](#aliexpress-product-api) | `/v2/aliexpress/product` | 2 | Scrape a single AliExpress `/item/` page from its URL |
-| [AliExpress Search API](#aliexpress-search-api) | `/v2/aliexpress/search` | 2 | Scrape AliExpress search results from a keyword or a wholesale URL |
-| [AliExpress Store Product API](#aliexpress-store-product-api) | `/v2/aliexpress/store/product` | 2 | List the products of an AliExpress seller store from a store URL or numeric store ID |
-| [AliExpress Reviews API](#aliexpress-reviews-api) | `/v2/aliexpress/product/reviews` | 1 | AliExpress Reviews API |
+| [AliExpress Product API](#aliexpress-product-api) | `/v2/aliexpress/product` | 200 | Scrape a single AliExpress `/item/` page from its URL |
+| [AliExpress Search API](#aliexpress-search-api) | `/v2/aliexpress/search` | 200 | Scrape AliExpress search results from a keyword or a wholesale URL |
+| [AliExpress Store Product API](#aliexpress-store-product-api) | `/v2/aliexpress/store/product` | 200 | List the products of an AliExpress seller store from a store URL or numeric store ID |
+| [AliExpress Reviews API](#aliexpress-reviews-api) | `/v2/aliexpress/product/reviews` | 100 | AliExpress Reviews API |
 
 ## Table of contents
 
@@ -50,7 +50,7 @@ pip install requests        # Python
 
 Scrape a single AliExpress `/item/` page from its URL: name, media, rating, reviews, sold and available counts, seller, price, original price, discount, delivery info, specifications and FAQs.
 
-`GET | POST https://api.piloterr.com/v2/aliexpress/product` · **2 credits per request** · [Full reference](https://www.piloterr.com/library/aliexpress-product)
+`GET | POST https://api.piloterr.com/v2/aliexpress/product` · **200 credits per request** · [Full reference](https://www.piloterr.com/library/aliexpress-product)
 
 ### Request parameters
 
@@ -200,7 +200,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Scrape AliExpress search results from a keyword or a wholesale URL: listings with title, price, currency, rating, sold count, seller and brand, plus pagination metadata.
 
-`GET | POST https://api.piloterr.com/v2/aliexpress/search` · **2 credits per request** · [Full reference](https://www.piloterr.com/library/aliexpress-search)
+`GET | POST https://api.piloterr.com/v2/aliexpress/search` · **200 credits per request** · [Full reference](https://www.piloterr.com/library/aliexpress-search)
 
 ### Request parameters
 
@@ -338,7 +338,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List the products of an AliExpress seller store from a store URL or numeric store ID: store metadata plus about 40 product cards, with optional sorting.
 
-`GET | POST https://api.piloterr.com/v2/aliexpress/store/product` · **2 credits per request** · [Full reference](https://www.piloterr.com/library/aliexpress-store-product)
+`GET | POST https://api.piloterr.com/v2/aliexpress/store/product` · **200 credits per request** · [Full reference](https://www.piloterr.com/library/aliexpress-store-product)
 
 ### Request parameters
 
@@ -467,7 +467,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 AliExpress Reviews API: list buyer reviews for a product id or item URL. Each review includes author, star rating, text, date, and photos when the buyer attached them.
 
-`GET | POST https://api.piloterr.com/v2/aliexpress/product/reviews` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/aliexpress/product/reviews` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -630,7 +630,7 @@ No. AliExpress pages are rendered in a real browser on Piloterr's side, with pro
 
 ### How much does a request cost?
 
-Each endpoint (Product, Search, Store Product) costs **2 credits** per request because it uses browser rendering. See the [Piloterr website](https://www.piloterr.com) for plans.
+Product, Search and Store Product cost **200 credits** per request because they use browser rendering; Product Reviews costs **100 credits**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### How do I paginate AliExpress search results?
 
