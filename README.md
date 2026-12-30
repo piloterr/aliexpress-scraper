@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://www.piloterr.com"><img src="images/banner.png" alt="AliExpress Scraper API by Piloterr – scrape AliExpress data as JSON" width="100%"></a>
+  <a href="https://www.piloterr.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=aliexpress-scraper"><img src="images/banner.png" alt="AliExpress Scraper API by Piloterr – scrape AliExpress data as JSON" width="100%"></a>
 </p>
 
 # AliExpress Scraper API
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/Piloterr-Get%20a%20free%20API%20key-111827)](https://app.piloterr.com) [![API docs](https://img.shields.io/badge/Docs-OpenAPI-0EA5E9)](https://app.piloterr.com/openapi) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/Piloterr-Get%20a%20free%20API%20key-111827)](https://app.piloterr.com/register?utm_source=github&utm_medium=referral&utm_campaign=aliexpress-scraper) [![API docs](https://img.shields.io/badge/Docs-OpenAPI-0EA5E9)](https://app.piloterr.com/openapi) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 The **Piloterr AliExpress Scraper API** lets you extract public data from [AliExpress](https://www.aliexpress.com) — product details, prices and discounts, shipping cost and estimated delivery, specifications, buyer FAQs, seller information, store catalogs and keyword search results — as **clean, structured JSON**. Pages are rendered in a real browser on Piloterr's side, so you never deal with proxies, CAPTCHAs or JavaScript-heavy HTML.
 
@@ -34,7 +34,7 @@ Use it for dropshipping product research, price and discount tracking, competito
 
 ## How it works
 
-1. **Create a free Piloterr account** and copy your API key from the [dashboard](https://app.piloterr.com).
+1. **Create a free Piloterr account** and copy your API key from the [dashboard](https://app.piloterr.com/register?utm_source=github&utm_medium=referral&utm_campaign=aliexpress-scraper).
 2. **Send a `GET` (or `POST`) request** to `https://api.piloterr.com/v2/...` with the header `x-api-key: YOUR_API_KEY`.
 3. **Receive structured JSON** — Piloterr handles rendering, proxies, retries and parsing.
 
@@ -50,7 +50,7 @@ pip install requests        # Python
 
 Scrape a single AliExpress `/item/` page from its URL: name, media, rating, reviews, sold and available counts, seller, price, original price, discount, delivery info, specifications and FAQs.
 
-`GET | POST https://api.piloterr.com/v2/aliexpress/product` · **200 credits per request** · [Full reference](https://www.piloterr.com/library/aliexpress-product)
+`GET | POST https://api.piloterr.com/v2/aliexpress/product` · **200 credits per request** · [Full reference](https://www.piloterr.com/library/aliexpress-product?utm_source=github&utm_medium=referral&utm_campaign=aliexpress-scraper)
 
 ### Request parameters
 
@@ -200,7 +200,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Scrape AliExpress search results from a keyword or a wholesale URL: listings with title, price, currency, rating, sold count, seller and brand, plus pagination metadata.
 
-`GET | POST https://api.piloterr.com/v2/aliexpress/search` · **200 credits per request** · [Full reference](https://www.piloterr.com/library/aliexpress-search)
+`GET | POST https://api.piloterr.com/v2/aliexpress/search` · **200 credits per request** · [Full reference](https://www.piloterr.com/library/aliexpress-search?utm_source=github&utm_medium=referral&utm_campaign=aliexpress-scraper)
 
 ### Request parameters
 
@@ -338,7 +338,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List the products of an AliExpress seller store from a store URL or numeric store ID: store metadata plus about 40 product cards, with optional sorting.
 
-`GET | POST https://api.piloterr.com/v2/aliexpress/store/product` · **200 credits per request** · [Full reference](https://www.piloterr.com/library/aliexpress-store-product)
+`GET | POST https://api.piloterr.com/v2/aliexpress/store/product` · **200 credits per request** · [Full reference](https://www.piloterr.com/library/aliexpress-store-product?utm_source=github&utm_medium=referral&utm_campaign=aliexpress-scraper)
 
 ### Request parameters
 
@@ -615,7 +615,7 @@ Ready-to-run examples live in the [`examples/`](examples) folder. Each one reads
 - **No infrastructure** — no proxies, headless browsers or CAPTCHA solving to run yourself.
 - **Structured JSON** — stable, documented fields instead of brittle HTML selectors.
 - **Pay per request** — transparent credit cost per endpoint, failed requests are retried for you.
-- **One API key, hundreds of sources** — AliExpress plus many other e-commerce, search and company data endpoints in the [Piloterr library](https://www.piloterr.com/library).
+- **One API key, hundreds of sources** — AliExpress plus many other e-commerce, search and company data endpoints in the [Piloterr library](https://www.piloterr.com/library?utm_source=github&utm_medium=referral&utm_campaign=aliexpress-scraper).
 - **Any language** — plain HTTPS + JSON, with examples for Python, TypeScript, cURL, PHP, C#, Go, Java, Ruby and Node.js.
 - **Run it over a list** — [Piloterr Dataflow](https://github.com/piloterr/dataflow) calls this API for every row of a CSV or a list, once or on a schedule, and returns the results as a file, an alert or a webhook.
 
@@ -631,7 +631,7 @@ No. AliExpress pages are rendered in a real browser on Piloterr's side, with pro
 
 ### How much does a request cost?
 
-Product, Search and Store Product cost **200 credits** per request because they use browser rendering; Product Reviews costs **100 credits**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Product, Search and Store Product cost **200 credits** per request because they use browser rendering; Product Reviews costs **100 credits**. See the [Piloterr website](https://www.piloterr.com?utm_source=github&utm_medium=referral&utm_campaign=aliexpress-scraper) for plans.
 
 ### How do I paginate AliExpress search results?
 
@@ -673,20 +673,20 @@ Use Piloterr from your own language with a typed client:
 ## Support
 
 - 💬 Join the [Piloterr Discord](https://discord.gg/CFj3ph8aHU) to ask questions and share what you build.
-- 📚 Browse the [API reference (OpenAPI)](https://app.piloterr.com/openapi) and the [Piloterr library](https://www.piloterr.com/library).
-- 🔑 [Get your API key](https://app.piloterr.com).
+- 📚 Browse the [API reference (OpenAPI)](https://app.piloterr.com/openapi) and the [Piloterr library](https://www.piloterr.com/library?utm_source=github&utm_medium=referral&utm_campaign=aliexpress-scraper).
+- 🔑 [Get your API key](https://app.piloterr.com/register?utm_source=github&utm_medium=referral&utm_campaign=aliexpress-scraper).
 
 ---
 
 <p align="center">
-  <a href="https://www.piloterr.com">
+  <a href="https://www.piloterr.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=aliexpress-scraper">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
       <img src="images/logo.svg" alt="Piloterr" height="32">
     </picture>
   </a>
   <br>
-  <sub>Built by <a href="https://www.piloterr.com">Piloterr</a> — web scraping APIs for e-commerce, search, real estate and more, one API key.</sub>
+  <sub>Built by <a href="https://www.piloterr.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=aliexpress-scraper">Piloterr</a> — web scraping APIs for e-commerce, search, real estate and more, one API key.</sub>
 </p>
 
 <sub>AliExpress is a trademark of its respective owner. This repository is not affiliated with or endorsed by AliExpress. Examples are released under the MIT license.</sub>
